@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+wandb/
+*.pt
+*.ckpt
+.mypy_cache/
+LICENSE
+requirements.txt
+plot_results.py
+README.md
